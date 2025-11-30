@@ -1,5 +1,5 @@
-# github.com-tu-user-gglmon-pkg-install-git
-# 1. Crea el proyecto mkdir ggmon-project &amp;&amp; cd ggmon-project git init echo "# GGLMon: Tu Monitor DevOps del Rancho" > README.md
+# github.com-tu-user-ggmon-pkg-install-git
+# 1. Crea el proyecto mkdir ggmon-project &amp;&amp; cd ggmon-project git init echo "# GGMon: Tu Monitor DevOps del Rancho" > README.md
 
 # 2. Crea index.html (la página principal – cópialo y pégalo)
 cat > index.html << 'EOF'
@@ -8,7 +8,7 @@ cat > index.html << 'EOF'
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GGLMon - Monitor DevOps Open Source 🇲🇽</title>
+    <title>GGMon - Monitor DevOps Open Source 🇲🇽</title>
     <style>
         body { font-family: Arial, sans-serif; background: #f4f4f4; color: #333; margin: 0; padding: 20px; }
         header { background: #3b5998; color: white; text-align: center; padding: 20px; }
@@ -19,7 +19,7 @@ cat > index.html << 'EOF'
 </head>
 <body>
     <header>
-        <h1>🎯 GGLMon: Backups Ceph en K8s desde el Rancho</h1>
+        <h1>🎯 GGMon: Backups Ceph en K8s desde el Rancho</h1>
         <p>Monitorea tu setup DevOps con Termux y ZTE Blade. Open source puro.</p>
     </header>
     
@@ -35,7 +35,7 @@ cat > index.html << 'EOF'
     
     <section id="repo">
         <h2>Repo en GitHub</h2>
-        <p>Clona y contribuye: <a href="https://github.com/tu-user/gglmon">github.com/tu-user/gglmon</a></p>
+        <p>Clona y contribuye: <a href="https://github.com/tu-user/ggmon">github.com/tu-user/ggmon</a></p>
     </section>
     
     <section id="contact">
@@ -53,7 +53,7 @@ cat > index.html << 'EOF'
     
     <script>
         // JS básico para interacciones
-        console.log("GGLMon cargado – ¡Éxitos, apa!");
+        console.log("GGMon cargado – ¡Éxitos, apa!");
     </script>
 </body>
 </html>
@@ -63,10 +63,10 @@ EOF
 echo "<link rel='stylesheet' href='styles.css'>" >> index.html  # Crea styles.css si lo expandes
 
 # 4. Sube a GitHub (crea repo en github.com primero, llámalo ggmon)
-git remote add origin https://github.com/tu-username/gglmon.git
+git remote add origin https://github.com/tu-username/ggmon.git
 git add .
-git commit -m "Lanzamiento inicial: Landing page GGLMon"
+git commit -m "Lanzamiento inicial: Landing page GGMon"
 git push -u origin main
 
 # 5. Hostea gratis en GitHub Pages
-echo "Ve a GitHub > Settings > Pages > Source: Deploy from branch 'main' > Save. Tu sitio: https://tu-username.github.io/gglmon”
+echo "Ve a GitHub > Settings > Pages > Source: Deploy from branch 'main' > Save. Tu sitio: https://tu-username.github.io/ggmon”
